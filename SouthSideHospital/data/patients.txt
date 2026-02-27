@@ -1,0 +1,3 @@
+101,1,Jane Doe,32,F,janedoe@hospital.com,123 Main St. City,INS12345,Diabetes|Hypertension,false,Diagnosis A,Treatment Plan A,3
+102,2,John Smith,45,M,johnsmith@hospital.com,456 Elm St.City,INS54321,Asthma,false,Diagnosis B,Treatment Plan B,3
+6,2,Patrikc Harrison,19,M,patrick@kask.net,New York,INS1220222,Hypertension|Astigmatism,false,No Diagnosis,No Treatment,3

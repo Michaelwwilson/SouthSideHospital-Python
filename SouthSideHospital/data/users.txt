@@ -1,0 +1,6 @@
+1,Patrick,S. Harrison,02/20/2023,admin,admin123,Administrator,admin@hospital.com,32,F,"123 Main St, City"
+2,Patrick,S. Harrison,02/20/2023,dr_smith,pass123,Doctor,drsmith@hospital.com,32,F,"123 Main St, City"
+3,Patrick,S. Harrison,02/20/2023,nurse_anna,nursepass,Nurse,nurseanna@hospital.com,32,F,"123 Main St, City"
+4,Patrick,S. Harrison,02/20/2023,john,john123,Receptionist,john@hospital.com,32,F,"123 Main St, City"
+6,Patrikc,Harrison,12/20/2002,jane,jane123,Patient,patrick@kask.net,19,M,New York, City
+6,human,human123,Patient,human@gmail.com,19,M,New York

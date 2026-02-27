@@ -1,0 +1,8 @@
+1,Appointment Limit,Doctors can only have a maximum of 10 appointments per day.
+2,Visiting Hours,Visitors are allowed only between 10 AM and 8 PM.
+3,Billing Discount,Senior citizens are eligible for a 10% discount on hospital bills.
+4,Emergency Protocols,All emergency cases must be attended within 15 minutes of arrival.
+5,Bed Allocation,ICU beds are prioritized for critical patients over non-critical patients.
+6,Hygiene Policy,All hospital staff must sanitize hands before and after attending to a patient.
+7,Medical Equipment Maintenance,All critical equipment must undergo maintenance every 3 months.
+10,Senior Citizen Discount,All Senior Citizens will have 50% discount on select services

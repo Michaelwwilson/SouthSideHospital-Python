@@ -1,0 +1,2 @@
+1,Occupied,101,201
+2,Available,,202

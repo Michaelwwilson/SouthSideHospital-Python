@@ -1,0 +1,4 @@
+1,101,Metformin,500mg,Once daily,Nurse Anna
+2,102,Lipitor,40mg,Once daily,Nurse Anna
+3,103,Aspirin,500mg,Once daily,Nurse Anna
+4,6,Simvastatin,40mg,Once daily,Nurse Anna
